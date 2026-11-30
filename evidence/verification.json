@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-29",
+  "timezone": "America/Santiago",
+  "version": "0.1.1",
+  "automatedTests": {
+    "total": 413,
+    "passed": 413,
+    "failed": 0
+  },
+  "build": "TypeScript strict and esbuild passed after npm ci",
+  "npmAudit": {
+    "vulnerabilities": 0
+  },
+  "realApplications": {
+    "Obsidian": "1.15.1 macOS: source, Live Preview, auto toggle, language/versions, note and selection commands, undo/redo; semicolon chain converted as two links; 0.1.1: comma-separated passages and abbreviated verse lists converted after Enter",
+    "Logos": "55.0 macOS: preferred Bible Rev 2:1–3:5; RVR60 John 3:16, 2 Kings 24:10–16, 25:8–12; ESV displayed acquisition page; 0.1.1: abbreviated 18-20 opened John 3:18–20 in RVR60"
+  },
+  "unverified": [
+    "authenticated web passage rendering",
+    "Android/iOS",
+    "Windows/Linux",
+    "ESV passage text with an owned license"
+  ]
+}

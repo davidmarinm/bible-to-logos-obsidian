@@ -1,0 +1,366 @@
+{
+  "checkedAt": "2026-11-29T12:52:10.456372+00:00",
+  "note": "Redirect checks do not prove passage/resource rendering in an authenticated app. The intentionally nonexistent resource is a control.",
+  "results": [
+    {
+      "url": "https://ref.ly/Ge1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/genesis/1/1"
+    },
+    {
+      "url": "https://ref.ly/Ex1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/exodus/1/1"
+    },
+    {
+      "url": "https://ref.ly/Le1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/leviticus/1/1"
+    },
+    {
+      "url": "https://ref.ly/Nu1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/numbers/1/1"
+    },
+    {
+      "url": "https://ref.ly/Dt1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/deuteronomy/1/1"
+    },
+    {
+      "url": "https://ref.ly/Jos1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/joshua/1/1"
+    },
+    {
+      "url": "https://ref.ly/Jdg1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/judges/1/1"
+    },
+    {
+      "url": "https://ref.ly/Ru1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/ruth/1/1"
+    },
+    {
+      "url": "https://ref.ly/1Sa1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/1-samuel/1/1"
+    },
+    {
+      "url": "https://ref.ly/2Sa1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/2-samuel/1/1"
+    },
+    {
+      "url": "https://ref.ly/1Ki1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/1-kings/1/1"
+    },
+    {
+      "url": "https://ref.ly/2Ki1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/2-kings/1/1"
+    },
+    {
+      "url": "https://ref.ly/1Ch1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/1-chronicles/1/1"
+    },
+    {
+      "url": "https://ref.ly/2Ch1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/2-chronicles/1/1"
+    },
+    {
+      "url": "https://ref.ly/Ezr1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/ezra/1/1"
+    },
+    {
+      "url": "https://ref.ly/Ne1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/nehemiah/1/1"
+    },
+    {
+      "url": "https://ref.ly/Es1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/esther/1/1"
+    },
+    {
+      "url": "https://ref.ly/Job1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/job/1/1"
+    },
+    {
+      "url": "https://ref.ly/Ps1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/psalm/1/1"
+    },
+    {
+      "url": "https://ref.ly/Pr1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/proverbs/1/1"
+    },
+    {
+      "url": "https://ref.ly/Ec1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/ecclesiastes/1/1"
+    },
+    {
+      "url": "https://ref.ly/So1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/song-of-solomon/1/1"
+    },
+    {
+      "url": "https://ref.ly/Is1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/isaiah/1/1"
+    },
+    {
+      "url": "https://ref.ly/Je1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/jeremiah/1/1"
+    },
+    {
+      "url": "https://ref.ly/La1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/lamentations/1/1"
+    },
+    {
+      "url": "https://ref.ly/Eze1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/ezekiel/1/1"
+    },
+    {
+      "url": "https://ref.ly/Da1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/daniel/1/1"
+    },
+    {
+      "url": "https://ref.ly/Ho1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/hosea/1/1"
+    },
+    {
+      "url": "https://ref.ly/Joe1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/joel/1/1"
+    },
+    {
+      "url": "https://ref.ly/Am1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/amos/1/1"
+    },
+    {
+      "url": "https://ref.ly/Ob1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/obadiah/1"
+    },
+    {
+      "url": "https://ref.ly/Jon1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/jonah/1/1"
+    },
+    {
+      "url": "https://ref.ly/Mic1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/micah/1/1"
+    },
+    {
+      "url": "https://ref.ly/Na1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/nahum/1/1"
+    },
+    {
+      "url": "https://ref.ly/Hab1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/habakkuk/1/1"
+    },
+    {
+      "url": "https://ref.ly/Zep1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/zephaniah/1/1"
+    },
+    {
+      "url": "https://ref.ly/Hag1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/haggai/1/1"
+    },
+    {
+      "url": "https://ref.ly/Zec1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/zechariah/1/1"
+    },
+    {
+      "url": "https://ref.ly/Mal1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/malachi/1/1"
+    },
+    {
+      "url": "https://ref.ly/Mt1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/matthew/1/1"
+    },
+    {
+      "url": "https://ref.ly/Mk1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/mark/1/1"
+    },
+    {
+      "url": "https://ref.ly/Lk1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/luke/1/1"
+    },
+    {
+      "url": "https://ref.ly/Jn1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/john/1/1"
+    },
+    {
+      "url": "https://ref.ly/Ac1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/acts/1/1"
+    },
+    {
+      "url": "https://ref.ly/Ro1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/romans/1/1"
+    },
+    {
+      "url": "https://ref.ly/1Co1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/1-corinthians/1/1"
+    },
+    {
+      "url": "https://ref.ly/2Co1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/2-corinthians/1/1"
+    },
+    {
+      "url": "https://ref.ly/Ga1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/galatians/1/1"
+    },
+    {
+      "url": "https://ref.ly/Eph1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/ephesians/1/1"
+    },
+    {
+      "url": "https://ref.ly/Php1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/philippians/1/1"
+    },
+    {
+      "url": "https://ref.ly/Col1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/colossians/1/1"
+    },
+    {
+      "url": "https://ref.ly/1Th1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/1-thessalonians/1/1"
+    },
+    {
+      "url": "https://ref.ly/2Th1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/2-thessalonians/1/1"
+    },
+    {
+      "url": "https://ref.ly/1Ti1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/1-timothy/1/1"
+    },
+    {
+      "url": "https://ref.ly/2Ti1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/2-timothy/1/1"
+    },
+    {
+      "url": "https://ref.ly/Tt1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/titus/1/1"
+    },
+    {
+      "url": "https://ref.ly/Phm1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/philemon/1"
+    },
+    {
+      "url": "https://ref.ly/Heb1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/hebrews/1/1"
+    },
+    {
+      "url": "https://ref.ly/Jas1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/james/1/1"
+    },
+    {
+      "url": "https://ref.ly/1Pe1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/1-peter/1/1"
+    },
+    {
+      "url": "https://ref.ly/2Pe1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/2-peter/1/1"
+    },
+    {
+      "url": "https://ref.ly/1Jn1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/1-john/1/1"
+    },
+    {
+      "url": "https://ref.ly/2Jn1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/2-john/1"
+    },
+    {
+      "url": "https://ref.ly/3Jn1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/3-john/1"
+    },
+    {
+      "url": "https://ref.ly/Jud1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/jude/1"
+    },
+    {
+      "url": "https://ref.ly/Re1.1",
+      "status": 302,
+      "location": "https://biblia.com/bible/esv/revelation/1/1"
+    },
+    {
+      "url": "https://ref.ly/logosref/Bible.Re2.1",
+      "status": 302,
+      "location": "/Re2.1"
+    },
+    {
+      "url": "https://ref.ly/logosref/Bible.Re2.1-3.5",
+      "status": 302,
+      "location": "/Re2.1-3.5"
+    },
+    {
+      "url": "https://ref.ly/logosref/Bible.Ps23",
+      "status": 302,
+      "location": "/Ps23"
+    },
+    {
+      "url": "https://ref.ly/logosres/rvr60?ref=Bible.Jn3.16",
+      "status": 301,
+      "location": "https://app.logos.com/refly?uri=logosres%3Arvr60%3Bref%3DBible.Jn3.16"
+    },
+    {
+      "url": "https://ref.ly/logosres/esv?ref=BibleESV.Jn3.16",
+      "status": 301,
+      "location": "https://app.logos.com/refly?uri=logosres%3Aesv%3Bref%3DBibleESV.Jn3.16"
+    },
+    {
+      "url": "https://ref.ly/logosres/not-a-real-resource?ref=Bible.Jn3.16",
+      "status": 301,
+      "location": "https://app.logos.com/refly?uri=logosres%3Anot-a-real-resource%3Bref%3DBible.Jn3.16"
+    }
+  ]
+}

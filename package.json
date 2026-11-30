@@ -1,0 +1,33 @@
+{
+  "name": "obsidian-bible-to-logos",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && node esbuild.config.mjs",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "generate-data": "node scripts/generate-data.mjs"
+  },
+  "dependencies": {
+    "@lezer/markdown": "1.8.2"
+  },
+  "devDependencies": {
+    "@codemirror/commands": "6.11.2",
+    "@codemirror/state": "6.7.6",
+    "@codemirror/view": "6.43.13",
+    "@types/node": "^24.0.0",
+    "bible-passage-reference-parser": "4.0.0",
+    "esbuild": "0.28.2",
+    "obsidian": "1.14.4",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "David (con Codex)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/davidmarinm/bible-to-logos-obsidian.git"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "bible-to-logos",
+  "name": "Bible to Logos",
+  "version": "0.1.1",
+  "minAppVersion": "1.8.0",
+  "description": "Convierte referencias bíblicas en español e inglés en enlaces Markdown a Logos.",
+  "author": "David (con Codex)",
+  "isDesktopOnly": false
+}
